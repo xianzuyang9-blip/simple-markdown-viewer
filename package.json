@@ -7,7 +7,7 @@
   "main": "index.html",
   "scripts": {
     "start": "nw .",
-    "build": "nw-builder --platforms win64 --buildDir dist/ ."
+    "build": "node scripts/build.mjs"
   },
   "window": {
     "title": "Simple Markdown Viewer",
